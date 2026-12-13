@@ -23,30 +23,30 @@
   font-display: swap;
 }
 
-/* Maple Light / Dark Color Scheme */
+/* Maple Obsidian Color Scheme */
 :root {
-  --bg-primary: #fffffe;
-  --fg-primary: #475569;
-  --accent: #85987c;
-  --accent-hover: #99ac90;
+  --bg-primary: hsl(35 12% 97%);
+  --fg-primary: #34302b;
+  --accent: hsl(35 22% 56%);
+  --accent-hover: hsl(35 22% 48%);
   --aqua: #0585a8;
-  --border: #8393aa66;
-  --surface: #fafaf9;
-  --hover-background: #d9dfd366;
-  --photo-shadow: rgba(71, 85, 105, 0.12);
+  --border: hsl(35 17.2% 80.6% / 75%);
+  --surface: hsl(35 10% 95%);
+  --hover-background: hsl(35 17.2% 80.6% / 25%);
+  --photo-shadow: rgb(52 48 43 / 12%);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-primary: #1e1e1f;
-    --fg-primary: #cbd5e1;
-    --accent: #8dbe74;
-    --accent-hover: #a1d288;
-    --aqua: #8fc7ff;
-    --border: #44444b;
-    --surface: #171718;
-    --hover-background: #4755694d;
-    --photo-shadow: rgba(23, 23, 24, 0.8);
+    --bg-primary: hsl(207 5% 11%);
+    --fg-primary: hsl(207 50% 94% / 75%);
+    --accent: hsl(207 24% 44.2%);
+    --accent-hover: hsl(207 24% 52%);
+    --aqua: hsl(207 78% 72%);
+    --border: hsl(207 8% 30%);
+    --surface: hsl(207 10% 13%);
+    --hover-background: hsl(207 24% 52% / 20%);
+    --photo-shadow: rgb(0 0 0 / 40%);
   }
 }
 
